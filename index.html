@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VEZBA_1 - Slike i kontrole</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="container">
+        <div class="image-tab active" id="tab1">
+            <div class="image-wrapper">
+                <img src="assets/slika1.png" alt="Slika 1" id="image1" />
+                <!-- Kontrole na slici 1 -->
+                <input type="text" placeholder="unesi vrednost" class="control tab1-textbox1" />
+                <input type="text" placeholder="unesi vrednost" class="control tab1-textbox2" />
+                <select class="control tab1-dropdown1">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <select class="control tab1-dropdown2">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <input type="date" class="control tab1-date" />
+            </div>
+        </div>
+
+        <div class="image-tab" id="tab2">
+            <div class="image-wrapper">
+                <img src="assets/slika2.png" alt="Slika 2" id="image2" />
+                <!-- Kontrole na slici 2 -->
+                <input type="text" placeholder="unesi vrednost" class="control tab2-textbox1" />
+                <input type="text" placeholder="unesi vrednost" class="control tab2-textbox2" />
+                <select class="control tab2-dropdown1">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <select class="control tab2-dropdown2">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <input type="date" class="control tab2-date" />
+            </div>
+        </div>
+
+        <div class="image-tab" id="tab3">
+            <div class="image-wrapper">
+                <img src="assets/slika3.png" alt="Slika 3" id="image3" />
+                <!-- Kontrole na slici 3 -->
+                <input type="text" placeholder="unesi vrednost" class="control tab3-textbox1" />
+                <input type="text" placeholder="unesi vrednost" class="control tab3-textbox2" />
+                <input type="text" placeholder="unesi vrednost" class="control tab3-textbox3" />
+                <input type="text" placeholder="unesi vrednost" class="control tab3-textbox4" />
+                <input type="text" placeholder="unesi vrednost" class="control tab3-textbox5" />
+                <select class="control tab3-dropdown1">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <select class="control tab3-dropdown2">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <select class="control tab3-dropdown3">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <select class="control tab3-dropdown4">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+                <input type="date" class="control tab3-date" />
+            </div>
+        </div>
+
+        <div class="image-tab" id="tab4">
+            <div class="image-wrapper">
+                <img src="assets/slika4.png" alt="Slika 4" id="image4" />
+                <!-- Kontrole na slici 4 -->
+                <select class="control tab4-dropdown1">
+                    <option disabled selected>izaberi stavku</option>
+                    <option>stavka 1</option>
+                    <option>stavka 2</option>
+                    <option>stavka 3</option>
+                    <option>stavka 4</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div id="tabs">
+		<button class="tab-btn active" data-target="tab1">Slika 1</button>
+		<button class="tab-btn" data-target="tab2">Slika 2</button>
+		<button class="tab-btn" data-target="tab3">Slika 3</button>
+		<button class="tab-btn" data-target="tab4">Slika 4</button>
+	</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

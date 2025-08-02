@@ -1,0 +1,95 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    width: 100%;
+    height: calc(100% - 50px);
+    position: relative;
+}
+
+.image-tab {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.image-tab.active {
+    display: block;
+}
+
+.image-wrapper {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    position: relative;
+}
+
+/* Kontrole pozicionirane apsolutno preko slike */
+.control {
+    position: absolute;
+}
+
+/* Primer pozicija za kontrole na slici 1 */
+.tab1-textbox1 { top: 50px; left: 100px; width: 150px; }
+.tab1-textbox2 { top: 100px; left: 100px; width: 150px; }
+.tab1-dropdown1 { top: 150px; left: 100px; width: 160px; }
+.tab1-dropdown2 { top: 200px; left: 100px; width: 160px; }
+.tab1-date { top: 250px; left: 100px; width: 160px; }
+
+/* Pozicije za kontrole na slici 2 */
+.tab2-textbox1 { top: 60px; left: 120px; width: 150px; }
+.tab2-textbox2 { top: 110px; left: 120px; width: 150px; }
+.tab2-dropdown1 { top: 160px; left: 120px; width: 160px; }
+.tab2-dropdown2 { top: 210px; left: 120px; width: 160px; }
+.tab2-date { top: 260px; left: 120px; width: 160px; }
+
+/* Pozicije za kontrole na slici 3 */
+.tab3-textbox1 { top: 40px; left: 140px; width: 140px; }
+.tab3-textbox2 { top: 80px; left: 140px; width: 140px; }
+.tab3-textbox3 { top: 120px; left: 140px; width: 140px; }
+.tab3-textbox4 { top: 160px; left: 140px; width: 140px; }
+.tab3-textbox5 { top: 200px; left: 140px; width: 140px; }
+
+.tab3-dropdown1 { top: 240px; left: 140px; width: 150px; }
+.tab3-dropdown2 { top: 280px; left: 140px; width: 150px; }
+.tab3-dropdown3 { top: 320px; left: 140px; width: 150px; }
+.tab3-dropdown4 { top: 360px; left: 140px; width: 150px; }
+
+.tab3-date { top: 400px; left: 140px; width: 150px; }
+
+/* Pozicije za kontrolu na slici 4 */
+.tab4-dropdown1 { top: 100px; left: 100px; width: 160px; }
+
+/* Tabovi na dnu */
+#tabs {
+    height: 50px;
+    background: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tab-btn {
+    background: transparent;
+    border: none;
+    color: #ccc;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px 15px;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.tab-btn:hover {
+    color: white;
+}
+
+.tab-btn.active {
+    color: white;
+    border-bottom: 2px solid #0af;
+}
